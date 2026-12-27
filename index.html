@@ -113,13 +113,8 @@
       padding: 36px 20px 64px;
     }
 
-    .section {
-      display: none;
-    }
-
-    .section.active {
-      display: block;
-    }
+    .section { display: none; }
+    .section.active { display: block; }
 
     .section-header {
       margin-bottom: 24px;
@@ -144,7 +139,7 @@
       margin-top: 4px;
     }
 
-    /* 이미지 없을 때 표시되는 안내 박스 */
+    /* 이미지 없을 때 안내 박스 */
     .img-fallback {
       display: inline-flex;
       align-items: center;
@@ -378,15 +373,40 @@
       margin-bottom: 24px;
     }
 
+    .login-gate {
+      background-color: #f9fafb;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 20px;
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .login-gate p {
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 14px;
+    }
+
+    .user-status-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding-bottom: 14px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
     .form-title {
       font-size: 1.05rem;
       font-weight: 700;
       margin-bottom: 14px;
     }
 
-    .form-group {
-      margin-bottom: 12px;
-    }
+    .form-group { margin-bottom: 12px; }
 
     input[type="text"],
     input[type="email"],
@@ -403,9 +423,7 @@
       outline: none;
     }
 
-    input:focus, textarea:focus {
-      border-color: var(--accent);
-    }
+    input:focus, textarea:focus { border-color: var(--accent); }
 
     textarea {
       resize: vertical;
@@ -437,14 +455,8 @@
       cursor: pointer;
     }
 
-    .btn-primary:hover {
-      background-color: #1e40af;
-    }
-
-    .btn-primary:disabled {
-      background-color: #9ca3af;
-      cursor: not-allowed;
-    }
+    .btn-primary:hover { background-color: #1e40af; }
+    .btn-primary:disabled { background-color: #9ca3af; cursor: not-allowed; }
 
     .btn-outline {
       background-color: #ffffff;
@@ -457,9 +469,7 @@
       cursor: pointer;
     }
 
-    .btn-outline:hover {
-      background-color: var(--bg-sub);
-    }
+    .btn-outline:hover { background-color: var(--bg-sub); }
 
     .btn-danger {
       background-color: #ffffff;
@@ -472,9 +482,7 @@
       cursor: pointer;
     }
 
-    .btn-danger:hover {
-      background-color: #fef2f2;
-    }
+    .btn-danger:hover { background-color: #fef2f2; }
 
     .alert {
       padding: 12px 14px;
@@ -521,23 +529,9 @@
       flex-wrap: wrap;
     }
 
-    .feed-author {
-      font-weight: 800;
-      font-size: 0.98rem;
-      color: var(--text-main);
-    }
-
-    .feed-title {
-      font-weight: 800;
-      font-size: 1.15rem;
-      color: var(--text-main);
-      margin-bottom: 8px;
-    }
-
-    .feed-date {
-      font-size: 0.82rem;
-      color: var(--text-sub);
-    }
+    .feed-author { font-weight: 800; font-size: 0.98rem; color: var(--text-main); }
+    .feed-title { font-weight: 800; font-size: 1.15rem; color: var(--text-main); margin-bottom: 8px; }
+    .feed-date { font-size: 0.82rem; color: var(--text-sub); }
 
     .feed-content {
       font-size: 0.96rem;
@@ -565,7 +559,7 @@
       font-size: 0.95rem;
     }
 
-    /* 관리자 로그인 모달 */
+    /* 모달 */
     .modal-backdrop {
       display: none;
       position: fixed;
@@ -577,41 +571,65 @@
       padding: 20px;
     }
 
-    .modal-backdrop.open {
-      display: flex;
-    }
+    .modal-backdrop.open { display: flex; }
 
     .modal {
       background-color: #ffffff;
       border-radius: 16px;
       border: 1px solid var(--border);
-      max-width: 380px;
+      max-width: 400px;
       width: 100%;
       padding: 24px;
     }
 
-    .modal h3 {
-      font-size: 1.2rem;
-      font-weight: 800;
-      margin-bottom: 6px;
-    }
+    .modal h3 { font-size: 1.2rem; font-weight: 800; margin-bottom: 6px; }
+    .modal p { font-size: 0.86rem; color: var(--text-sub); margin-bottom: 16px; }
 
-    .modal p {
-      font-size: 0.86rem;
-      color: var(--text-sub);
+    .modal-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
       margin-bottom: 16px;
+      background-color: var(--bg-sub);
+      padding: 4px;
+      border-radius: 10px;
     }
 
-    .admin-badge {
+    .modal-tab-btn {
+      background-color: transparent;
+      border: none;
+      padding: 8px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--text-sub);
+      cursor: pointer;
+    }
+
+    .modal-tab-btn.active {
+      background-color: #ffffff;
+      color: var(--text-main);
+    }
+
+    .role-badge {
       display: inline-block;
-      background-color: #eff6ff;
-      color: var(--accent);
-      border: 1px solid #bfdbfe;
       font-size: 0.78rem;
       font-weight: 700;
       padding: 4px 10px;
       border-radius: 999px;
       margin-right: 6px;
+    }
+
+    .role-admin {
+      background-color: #eff6ff;
+      color: var(--accent);
+      border: 1px solid #bfdbfe;
+    }
+
+    .role-member {
+      background-color: #f0fdf4;
+      color: #15803d;
+      border: 1px solid #bbf7d0;
     }
 
     footer {
@@ -631,6 +649,13 @@
       justify-content: space-between;
       flex-wrap: wrap;
       gap: 10px;
+    }
+
+    .footer-btns {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
     }
 
     @media (max-width: 720px) {
@@ -782,7 +807,7 @@
       </div>
 
       <form id="news-form" class="board-form" style="display: none;" onsubmit="submitNews(event)">
-        <div class="form-title">새 뉴스 작성 (관리자)</div>
+        <div class="form-title">새 뉴스 작성 (관리자 전용)</div>
         <div id="news-alert" class="alert"></div>
         <div class="form-group">
           <input type="text" id="news-title" maxlength="60" placeholder="뉴스 제목 (1~60자)" required />
@@ -806,12 +831,23 @@
       <div class="section-header">
         <div>
           <h2>커뮤니티</h2>
-          <p>자유롭게 응원 메시지를 남겨보세요</p>
+          <p>로그인한 회원만 글을 작성할 수 있습니다</p>
         </div>
         <button class="btn-outline" onclick="loadPosts()">새로고침</button>
       </div>
 
-      <form id="post-form" class="board-form" onsubmit="submitPost(event)">
+      <!-- 로그인 안 했을 때 보이는 안내 박스 -->
+      <div id="post-login-gate" class="login-gate">
+        <p>로그인한 회원만 커뮤니티 글을 작성할 수 있습니다.</p>
+        <button class="btn-primary" onclick="openMemberModal('login')">회원 로그인 / 회원가입</button>
+      </div>
+
+      <!-- 로그인했을 때만 보이는 글쓰기 폼 -->
+      <form id="post-form" class="board-form" style="display: none;" onsubmit="submitPost(event)">
+        <div class="user-status-bar">
+          <div id="community-user-info"></div>
+          <button type="button" class="btn-outline" onclick="handleLogout()">로그아웃</button>
+        </div>
         <div class="form-title">글 남기기</div>
         <div id="post-alert" class="alert"></div>
         <div class="form-group">
@@ -835,17 +871,42 @@
   <footer>
     <div class="footer-inner">
       <span>&copy; ICHEON LEAGUE</span>
-      <div id="admin-status-area">
+      <div id="auth-status-area" class="footer-btns">
+        <button class="btn-outline" onclick="openMemberModal('login')">회원 로그인</button>
         <button class="btn-outline" onclick="openAdminModal()">관리자 로그인</button>
       </div>
     </div>
   </footer>
 
-  <!-- 관리자 로그인 창 -->
+  <!-- 일반 회원 로그인 / 회원가입 모달 -->
+  <div id="member-modal" class="modal-backdrop" onclick="if(event.target === this) closeMemberModal()">
+    <div class="modal">
+      <div class="modal-tabs">
+        <button type="button" id="tab-member-login" class="modal-tab-btn active" onclick="switchMemberMode('login')">회원 로그인</button>
+        <button type="button" id="tab-member-signup" class="modal-tab-btn" onclick="switchMemberMode('signup')">회원가입</button>
+      </div>
+      <p id="member-modal-desc">커뮤니티 글 작성을 위해 로그인하세요.</p>
+      <div id="member-alert" class="alert"></div>
+      <form onsubmit="handleMemberSubmit(event)">
+        <div class="form-group">
+          <input type="email" id="member-email" placeholder="이메일 주소" required />
+        </div>
+        <div class="form-group">
+          <input type="password" id="member-password" minlength="6" placeholder="비밀번호 (6자 이상)" required />
+        </div>
+        <div class="form-footer" style="margin-top: 14px;">
+          <button type="button" class="btn-outline" onclick="closeMemberModal()">닫기</button>
+          <button type="submit" id="member-submit-btn" class="btn-primary">로그인</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 관리자 전용 로그인 모달 -->
   <div id="admin-modal" class="modal-backdrop" onclick="if(event.target === this) closeAdminModal()">
     <div class="modal">
-      <h3>관리자 로그인</h3>
-      <p>Supabase에 등록된 관리자 이메일과 비밀번호를 입력하세요.</p>
+      <h3>관리자 전용 로그인</h3>
+      <p>뉴스 작성 및 게시글 관리 권한이 있는 관리자만 로그인할 수 있습니다.</p>
       <div id="login-alert" class="alert"></div>
       <form onsubmit="handleAdminLogin(event)">
         <div class="form-group">
@@ -856,7 +917,7 @@
         </div>
         <div class="form-footer" style="margin-top: 14px;">
           <button type="button" class="btn-outline" onclick="closeAdminModal()">닫기</button>
-          <button type="submit" id="login-submit-btn" class="btn-primary">로그인</button>
+          <button type="submit" id="login-submit-btn" class="btn-primary">관리자 로그인</button>
         </div>
       </form>
     </div>
@@ -864,7 +925,7 @@
 
   <script>
     // ========================================================
-    // 1. Supabase 연결 설정 (비밀 키 제외, 게시 가능 키만 적용됨)
+    // 1. Supabase 연결 설정
     // ========================================================
     const SUPABASE_URL = "https://otmnnywksyhwhoowctgi.supabase.co";
     const SUPABASE_KEY = "sb_publishable_-4E-jhmZQ6g82u0orxgS1Q_ofCeskVJ";
@@ -881,6 +942,7 @@
 
     const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
     let isAdmin = false;
+    let memberMode = "login";
 
     function escapeHtml(str) {
       return String(str)
@@ -1141,6 +1203,68 @@
       loadPosts();
     }
 
+    // ================= 일반 회원 로그인 / 회원가입 모달 =================
+    function openMemberModal(mode = "login") {
+      hideAlert("member-alert");
+      switchMemberMode(mode);
+      document.getElementById("member-modal").classList.add("open");
+    }
+
+    function closeMemberModal() {
+      document.getElementById("member-modal").classList.remove("open");
+    }
+
+    function switchMemberMode(mode) {
+      memberMode = mode;
+      hideAlert("member-alert");
+      document.getElementById("tab-member-login").classList.toggle("active", mode === "login");
+      document.getElementById("tab-member-signup").classList.toggle("active", mode === "signup");
+      document.getElementById("member-modal-desc").textContent =
+        mode === "login"
+          ? "커뮤니티 글 작성을 위해 회원 계정으로 로그인하세요."
+          : "새 회원 계정을 만드세요. (가입 즉시 글 작성 가능)";
+      document.getElementById("member-submit-btn").textContent =
+        mode === "login" ? "로그인" : "회원가입";
+    }
+
+    async function handleMemberSubmit(e) {
+      e.preventDefault();
+      hideAlert("member-alert");
+
+      const email = document.getElementById("member-email").value.trim();
+      const password = document.getElementById("member-password").value;
+      const btn = document.getElementById("member-submit-btn");
+
+      btn.disabled = true;
+      if (memberMode === "signup") {
+        const { data, error } = await sb.auth.signUp({ email, password });
+        btn.disabled = false;
+
+        if (error) {
+          showAlert("member-alert", "회원가입 실패: " + error.message, "error");
+          return;
+        }
+        if (!data.session) {
+          showAlert("member-alert", "가입 완료! 이메일 인증 메일을 확인해 주세요.", "success");
+          return;
+        }
+      } else {
+        const { error } = await sb.auth.signInWithPassword({ email, password });
+        btn.disabled = false;
+
+        if (error) {
+          showAlert("member-alert", "로그인 실패: 이메일 또는 비밀번호를 확인하세요.", "error");
+          return;
+        }
+      }
+
+      await checkAuthStatus();
+      closeMemberModal();
+      loadNews();
+      loadPosts();
+    }
+
+    // ================= 관리자 전용 로그인 모달 =================
     function openAdminModal() {
       hideAlert("login-alert");
       document.getElementById("admin-modal").classList.add("open");
@@ -1148,34 +1272,6 @@
 
     function closeAdminModal() {
       document.getElementById("admin-modal").classList.remove("open");
-    }
-
-    async function checkAdminStatus() {
-      const { data: { session } } = await sb.auth.getSession();
-
-      if (session) {
-        const { data: adminCheck } = await sb.rpc("is_admin");
-        isAdmin = Boolean(adminCheck);
-      } else {
-        isAdmin = false;
-      }
-
-      document.getElementById("news-form").style.display = isAdmin ? "block" : "none";
-      const statusArea = document.getElementById("admin-status-area");
-
-      if (isAdmin) {
-        statusArea.innerHTML = `
-          <span class="admin-badge">관리자 로그인됨</span>
-          <button class="btn-outline" onclick="handleAdminLogout()">로그아웃</button>
-        `;
-      } else if (session) {
-        statusArea.innerHTML = `
-          <span class="form-hint">관리자 권한 없음</span>
-          <button class="btn-outline" onclick="handleAdminLogout()">로그아웃</button>
-        `;
-      } else {
-        statusArea.innerHTML = `<button class="btn-outline" onclick="openAdminModal()">관리자 로그인</button>`;
-      }
     }
 
     async function handleAdminLogin(e) {
@@ -1195,9 +1291,11 @@
         return;
       }
 
-      await checkAdminStatus();
+      await checkAuthStatus();
       if (!isAdmin) {
-        showAlert("login-alert", "로그인은 되었지만 private.admins 테이블에 등록된 관리자가 아닙니다.", "error");
+        await sb.auth.signOut();
+        await checkAuthStatus();
+        showAlert("login-alert", "관리자 계정이 아닙니다. 일반 회원 로그인을 이용해 주세요.", "error");
         return;
       }
 
@@ -1206,15 +1304,59 @@
       loadPosts();
     }
 
-    async function handleAdminLogout() {
+    async function handleLogout() {
       await sb.auth.signOut();
-      await checkAdminStatus();
+      await checkAuthStatus();
       loadNews();
       loadPosts();
     }
 
+    // ================= 로그인 상태 & 권한 확인 =================
+    async function checkAuthStatus() {
+      const { data: { session } } = await sb.auth.getSession();
+
+      if (session) {
+        const { data: adminCheck } = await sb.rpc("is_admin");
+        isAdmin = Boolean(adminCheck);
+      } else {
+        isAdmin = false;
+      }
+
+      const email = session?.user?.email ? escapeHtml(session.user.email) : "";
+
+      // 뉴스 작성 폼: 관리자만 보임
+      document.getElementById("news-form").style.display = isAdmin ? "block" : "none";
+
+      // 커뮤니티 글쓰기 폼: 로그인한 모든 사용자(일반 회원 + 관리자)에게 보임
+      document.getElementById("post-login-gate").style.display = session ? "none" : "block";
+      document.getElementById("post-form").style.display = session ? "block" : "none";
+
+      const communityUserInfo = document.getElementById("community-user-info");
+      const footerArea = document.getElementById("auth-status-area");
+
+      if (isAdmin) {
+        communityUserInfo.innerHTML = `<span class="role-badge role-admin">👑 관리자</span><span class="form-hint">${email}</span>`;
+        footerArea.innerHTML = `
+          <span class="role-badge role-admin">👑 관리자 로그인됨</span>
+          <button class="btn-outline" onclick="handleLogout()">로그아웃</button>
+        `;
+      } else if (session) {
+        communityUserInfo.innerHTML = `<span class="role-badge role-member">⚾ 일반 회원</span><span class="form-hint">${email}</span>`;
+        footerArea.innerHTML = `
+          <span class="role-badge role-member">⚾ 일반 회원 로그인됨</span>
+          <button class="btn-outline" onclick="handleLogout()">로그아웃</button>
+        `;
+      } else {
+        communityUserInfo.innerHTML = "";
+        footerArea.innerHTML = `
+          <button class="btn-outline" onclick="openMemberModal('login')">회원 로그인</button>
+          <button class="btn-outline" onclick="openAdminModal()">관리자 로그인</button>
+        `;
+      }
+    }
+
     renderStandings();
-    checkAdminStatus();
+    checkAuthStatus();
   </script>
 </body>
 </html>
