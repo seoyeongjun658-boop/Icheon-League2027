@@ -43,13 +43,13 @@
     }
 
     .nav-container {
-      max-width: 1040px;
+      max-width: 1080px;
       margin: 0 auto;
       padding: 12px 20px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 14px;
       flex-wrap: wrap;
     }
 
@@ -77,7 +77,7 @@
 
     nav {
       display: flex;
-      gap: 6px;
+      gap: 5px;
       flex-wrap: wrap;
     }
 
@@ -85,9 +85,9 @@
       background-color: transparent;
       border: 1px solid transparent;
       color: var(--text-sub);
-      padding: 8px 14px;
+      padding: 8px 13px;
       border-radius: 999px;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       font-weight: 600;
       cursor: pointer;
       transition: background-color 0.15s ease, color 0.15s ease;
@@ -107,17 +107,17 @@
     /* 메인 콘텐츠 영역 */
     main {
       flex: 1;
-      max-width: 1040px;
+      max-width: 1080px;
       width: 100%;
       margin: 0 auto;
-      padding: 36px 20px 64px;
+      padding: 34px 20px 64px;
     }
 
     .section { display: none; }
     .section.active { display: block; }
 
     .section-header {
-      margin-bottom: 24px;
+      margin-bottom: 22px;
       border-left: 4px solid var(--accent);
       padding-left: 14px;
       display: flex;
@@ -128,14 +128,14 @@
     }
 
     .section-header h2 {
-      font-size: 1.6rem;
+      font-size: 1.55rem;
       font-weight: 800;
       letter-spacing: -0.02em;
     }
 
     .section-header p {
       color: var(--text-sub);
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       margin-top: 4px;
     }
 
@@ -186,11 +186,30 @@
     .hero-sub {
       color: var(--text-sub);
       font-size: 1rem;
+      margin-bottom: 20px;
+    }
+
+    .insta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: #111827;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 11px 22px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      transition: background-color 0.15s ease;
+    }
+
+    .insta-btn:hover {
+      background-color: #374151;
     }
 
     .quick-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
       gap: 14px;
       margin-top: 20px;
     }
@@ -199,7 +218,7 @@
       background-color: #ffffff;
       border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 22px 16px;
+      padding: 22px 14px;
       text-align: center;
       cursor: pointer;
       color: var(--text-main);
@@ -218,22 +237,46 @@
     }
 
     .quick-card h3 {
-      font-size: 1.05rem;
+      font-size: 1.02rem;
       font-weight: 700;
       margin-bottom: 4px;
     }
 
     .quick-card span {
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       color: var(--text-sub);
     }
 
-    /* 2. 순위표 화면 */
+    /* 2. 순위표 & 스코어보드 */
+    .filter-pills {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .pill-btn {
+      background-color: var(--bg-sub);
+      border: 1px solid var(--border);
+      color: var(--text-sub);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .pill-btn.active {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
     .table-wrap {
       background-color: #ffffff;
       border: 1px solid var(--border);
       border-radius: 16px;
       overflow-x: auto;
+      margin-bottom: 36px;
     }
 
     table {
@@ -304,6 +347,86 @@
       font-size: 1rem;
     }
 
+    /* 스코어보드 카드 */
+    .score-grid-form {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .score-card {
+      background-color: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 20px;
+    }
+
+    .score-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .season-tag {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      background-color: #eff6ff;
+      color: var(--accent);
+      border: 1px solid #bfdbfe;
+    }
+
+    .score-matchup {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .score-team {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .score-team.right {
+      justify-content: flex-end;
+      text-align: right;
+    }
+
+    .score-team img {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+
+    .score-team-name {
+      font-weight: 700;
+      font-size: 0.98rem;
+    }
+
+    .score-numbers {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 1.45rem;
+      font-weight: 900;
+      padding: 6px 14px;
+      border-radius: 12px;
+      background-color: var(--bg-sub);
+    }
+
+    .score-win { color: var(--accent); }
+    .score-lose { color: var(--text-sub); }
+
     /* 3. 참가 구단 (단색 배경) */
     .teams-grid {
       display: grid;
@@ -343,7 +466,110 @@
     .theme-songjeong { background-color: #15803d; }
     .theme-hyoyang   { background-color: #0f766e; }
 
-    /* 4. 리그 일정 */
+    /* 4. 토너먼트 대진표 */
+    .bracket-tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .bracket-tab-btn {
+      flex: 1;
+      padding: 12px 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background-color: #ffffff;
+      color: var(--text-sub);
+      font-size: 0.98rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .bracket-tab-btn.active {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .bracket-board {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .bracket-card {
+      background-color: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .bracket-card.is-final {
+      border: 2px solid var(--accent);
+      grid-column: span 2;
+    }
+
+    .bracket-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+      gap: 8px;
+    }
+
+    .bracket-round {
+      font-size: 0.86rem;
+      font-weight: 800;
+      color: var(--accent);
+    }
+
+    .bracket-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      margin-bottom: 8px;
+      background-color: #ffffff;
+    }
+
+    .bracket-row.winner-row {
+      background-color: #eff6ff;
+      border-color: #93c5fd;
+    }
+
+    .bracket-team {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    .bracket-team img {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1px solid var(--border);
+    }
+
+    .bracket-score {
+      font-weight: 800;
+      font-size: 1rem;
+      min-width: 26px;
+      text-align: right;
+    }
+
+    .bracket-winner-bar {
+      margin-top: 8px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #15803d;
+    }
+
+    /* 5. 리그 일정 */
     .schedule-box {
       background-color: #ffffff;
       border: 1px dashed #cbd5e1;
@@ -364,7 +590,7 @@
       letter-spacing: 0.04em;
     }
 
-    /* 5 & 6. 뉴스 / 커뮤니티 공통 스타일 */
+    /* 6 & 7. 뉴스 / 커뮤니티 공통 */
     .board-form {
       background-color: #ffffff;
       border: 1px solid var(--border);
@@ -408,22 +634,33 @@
 
     .form-group { margin-bottom: 12px; }
 
+    label.field-label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #374151;
+      margin-bottom: 5px;
+    }
+
     input[type="text"],
     input[type="email"],
     input[type="password"],
+    input[type="number"],
+    input[type="date"],
+    select,
     textarea {
       width: 100%;
-      padding: 11px 14px;
+      padding: 10px 13px;
       border: 1px solid #d1d5db;
       border-radius: 10px;
       font-family: inherit;
-      font-size: 0.95rem;
+      font-size: 0.94rem;
       color: var(--text-main);
       background-color: #ffffff;
       outline: none;
     }
 
-    input:focus, textarea:focus { border-color: var(--accent); }
+    input:focus, select:focus, textarea:focus { border-color: var(--accent); }
 
     textarea {
       resize: vertical;
@@ -436,7 +673,7 @@
       justify-content: space-between;
       gap: 12px;
       flex-wrap: wrap;
-      margin-top: 8px;
+      margin-top: 10px;
     }
 
     .form-hint {
@@ -577,7 +814,7 @@
       background-color: #ffffff;
       border-radius: 16px;
       border: 1px solid var(--border);
-      max-width: 400px;
+      max-width: 420px;
       width: 100%;
       padding: 24px;
     }
@@ -642,7 +879,7 @@
     }
 
     .footer-inner {
-      max-width: 1040px;
+      max-width: 1080px;
       margin: 0 auto;
       display: flex;
       align-items: center;
@@ -663,6 +900,11 @@
       .brand { justify-content: center; }
       nav { justify-content: center; }
       .teams-grid { grid-template-columns: 1fr; }
+      .bracket-board { grid-template-columns: 1fr; }
+      .bracket-card.is-final { grid-column: span 1; }
+      .score-grid-form { grid-template-columns: 1fr; }
+      .score-matchup { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .score-team.right { justify-content: center; }
       .hero h1 { font-size: 1.55rem; }
       .footer-inner { justify-content: center; flex-direction: column; }
     }
@@ -679,7 +921,8 @@
       </div>
       <nav>
         <button class="nav-btn active" data-target="home" onclick="showSection('home')">홈</button>
-        <button class="nav-btn" data-target="standings" onclick="showSection('standings')">순위표</button>
+        <button class="nav-btn" data-target="standings" onclick="showSection('standings')">순위표 · 스코어</button>
+        <button class="nav-btn" data-target="bracket" onclick="showSection('bracket')">대진표</button>
         <button class="nav-btn" data-target="teams" onclick="showSection('teams')">참가 구단</button>
         <button class="nav-btn" data-target="schedule" onclick="showSection('schedule')">리그 일정</button>
         <button class="nav-btn" data-target="news" onclick="showSection('news')">뉴스</button>
@@ -695,13 +938,21 @@
         <img src="logo.png" alt="이천 리그 공식 로고" class="hero-logo" onerror="handleImgError(this, 'hero')" />
         <h1>ICHEON LEAGUE</h1>
         <p class="hero-sub">이천 리그 공식 홈페이지</p>
+        <a href="https://www.instagram.com/2000.league/" target="_blank" rel="noopener noreferrer" class="insta-btn">
+          📸 이천 리그 공식 인스타그램 (@2000.league)
+        </a>
       </div>
 
       <div class="quick-grid">
         <div class="quick-card" onclick="showSection('standings')">
           <span class="icon">🏆</span>
-          <h3>순위표</h3>
-          <span>구단별 승 · 무 · 패 현황</span>
+          <h3>순위표 · 스코어</h3>
+          <span>순위 및 경기 점수</span>
+        </div>
+        <div class="quick-card" onclick="showSection('bracket')">
+          <span class="icon">📊</span>
+          <h3>대진표</h3>
+          <span>썸머 / 윈터 토너먼트</span>
         </div>
         <div class="quick-card" onclick="showSection('teams')">
           <span class="icon">⚾</span>
@@ -726,12 +977,17 @@
       </div>
     </section>
 
-    <!-- 2. 순위표 섹션 -->
+    <!-- 2. 순위표 & 스코어보드 섹션 -->
     <section id="standings" class="section">
       <div class="section-header">
         <div>
           <h2>리그 순위표</h2>
-          <p>정규 시즌 구단별 순위 및 전적</p>
+          <p>썸머·윈터 정규 경기 스코어를 등록하면 순위가 자동 반영됩니다</p>
+        </div>
+        <div class="filter-pills">
+          <button class="pill-btn active" data-filter="전체" onclick="setStandingsFilter('전체')">전체</button>
+          <button class="pill-btn" data-filter="썸머리그" onclick="setStandingsFilter('썸머리그')">썸머리그</button>
+          <button class="pill-btn" data-filter="윈터리그" onclick="setStandingsFilter('윈터리그')">윈터리그</button>
         </div>
       </div>
 
@@ -749,9 +1005,93 @@
           <tbody id="standings-body"></tbody>
         </table>
       </div>
+
+      <!-- 스코어보드 -->
+      <div class="section-header">
+        <div>
+          <h2>경기 스코어보드</h2>
+          <p>최근 경기 결과 (관리자만 등록 가능)</p>
+        </div>
+        <button class="btn-outline" onclick="loadScores()">새로고침</button>
+      </div>
+
+      <!-- 관리자만 보이는 스코어 추가 폼 -->
+      <form id="score-form" class="board-form" style="display: none;" onsubmit="submitScore(event)">
+        <div class="form-title">경기 결과 추가 (관리자 전용)</div>
+        <div id="score-alert" class="alert"></div>
+        <div class="score-grid-form">
+          <div class="form-group">
+            <label class="field-label">리그 구분</label>
+            <select id="score-season">
+              <option value="썸머리그">썸머리그 (순위 반영)</option>
+              <option value="윈터리그">윈터리그 (순위 반영)</option>
+              <option value="이천 시리즈">이천 시리즈</option>
+              <option value="친선경기">친선경기</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="field-label">경기 날짜</label>
+            <input type="date" id="score-date" required />
+          </div>
+          <div class="form-group">
+            <label class="field-label">홈 팀</label>
+            <select id="score-home-team">
+              <option value="신룡즈">신룡즈</option>
+              <option value="근결 야구단">근결 야구단</option>
+              <option value="송정중">송정중</option>
+              <option value="효양중">효양중</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="field-label">홈 팀 점수</label>
+            <input type="number" id="score-home-val" min="0" max="99" value="0" required />
+          </div>
+          <div class="form-group">
+            <label class="field-label">원정 팀</label>
+            <select id="score-away-team">
+              <option value="근결 야구단">근결 야구단</option>
+              <option value="신룡즈">신룡즈</option>
+              <option value="송정중">송정중</option>
+              <option value="효양중">효양중</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="field-label">원정 팀 점수</label>
+            <input type="number" id="score-away-val" min="0" max="99" value="0" required />
+          </div>
+        </div>
+        <div class="form-footer">
+          <span class="form-hint">썸머·윈터 경기 점수는 위 순위표에 자동 합산됩니다.</span>
+          <button type="submit" id="score-submit-btn" class="btn-primary">스코어 등록</button>
+        </div>
+      </form>
+
+      <div id="scores-list" class="feed-list">
+        <div class="empty-box">불러오는 중...</div>
+      </div>
     </section>
 
-    <!-- 3. 참가 구단 섹션 -->
+    <!-- 3. 토너먼트 대진표 섹션 (썸머 / 윈터 분리) -->
+    <section id="bracket" class="section">
+      <div class="section-header">
+        <div>
+          <h2>토너먼트 대진표</h2>
+          <p>썸머리그 · 윈터리그 토너먼트 진행 현황</p>
+        </div>
+        <button class="btn-outline" onclick="loadBrackets()">새로고침</button>
+      </div>
+
+      <div class="bracket-tabs">
+        <button id="bracket-tab-summer" class="bracket-tab-btn active" onclick="switchBracketSeason('summer')">☀️ 썸머리그 대진표</button>
+        <button id="bracket-tab-winter" class="bracket-tab-btn" onclick="switchBracketSeason('winter')">❄️ 윈터리그 대진표</button>
+      </div>
+
+      <div id="bracket-board" class="bracket-board">
+        <div class="empty-box" style="grid-column: span 2;">불러오는 중...</div>
+      </div>
+    </section>
+
+    <!-- 4. 참가 구단 섹션 -->
     <section id="teams" class="section">
       <div class="section-header">
         <div>
@@ -783,7 +1123,7 @@
       </div>
     </section>
 
-    <!-- 4. 리그 일정 섹션 -->
+    <!-- 5. 리그 일정 섹션 -->
     <section id="schedule" class="section">
       <div class="section-header">
         <div>
@@ -796,7 +1136,7 @@
       </div>
     </section>
 
-    <!-- 5. 뉴스 섹션 -->
+    <!-- 6. 뉴스 섹션 -->
     <section id="news" class="section">
       <div class="section-header">
         <div>
@@ -826,7 +1166,7 @@
       </div>
     </section>
 
-    <!-- 6. 커뮤니티 섹션 -->
+    <!-- 7. 커뮤니티 섹션 -->
     <section id="community" class="section">
       <div class="section-header">
         <div>
@@ -836,13 +1176,11 @@
         <button class="btn-outline" onclick="loadPosts()">새로고침</button>
       </div>
 
-      <!-- 로그인 안 했을 때 보이는 안내 박스 -->
       <div id="post-login-gate" class="login-gate">
         <p>로그인한 회원만 커뮤니티 글을 작성할 수 있습니다.</p>
         <button class="btn-primary" onclick="openMemberModal('login')">회원 로그인 / 회원가입</button>
       </div>
 
-      <!-- 로그인했을 때만 보이는 글쓰기 폼 -->
       <form id="post-form" class="board-form" style="display: none;" onsubmit="submitPost(event)">
         <div class="user-status-bar">
           <div id="community-user-info"></div>
@@ -870,7 +1208,12 @@
 
   <footer>
     <div class="footer-inner">
-      <span>&copy; ICHEON LEAGUE</span>
+      <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
+        <span>&copy; ICHEON LEAGUE</span>
+        <a href="https://www.instagram.com/2000.league/" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none; font-weight: 700;">
+          인스타그램 (@2000.league)
+        </a>
+      </div>
       <div id="auth-status-area" class="footer-btns">
         <button class="btn-outline" onclick="openMemberModal('login')">회원 로그인</button>
         <button class="btn-outline" onclick="openAdminModal()">관리자 로그인</button>
@@ -906,7 +1249,7 @@
   <div id="admin-modal" class="modal-backdrop" onclick="if(event.target === this) closeAdminModal()">
     <div class="modal">
       <h3>관리자 전용 로그인</h3>
-      <p>뉴스 작성 및 게시글 관리 권한이 있는 관리자만 로그인할 수 있습니다.</p>
+      <p>뉴스·스코어·대진표 관리 권한이 있는 관리자만 로그인할 수 있습니다.</p>
       <div id="login-alert" class="alert"></div>
       <form onsubmit="handleAdminLogin(event)">
         <div class="form-group">
@@ -923,26 +1266,84 @@
     </div>
   </div>
 
+  <!-- 대진표 수정 모달 (관리자 전용) -->
+  <div id="bracket-modal" class="modal-backdrop" onclick="if(event.target === this) closeBracketModal()">
+    <div class="modal">
+      <h3 id="bracket-modal-title">대진표 수정</h3>
+      <p>참가 팀, 점수, 승자를 입력하고 저장하세요.</p>
+      <div id="bracket-alert" class="alert"></div>
+      <form onsubmit="saveBracketMatch(event)">
+        <input type="hidden" id="edit-bracket-id" />
+        <div class="score-grid-form">
+          <div class="form-group">
+            <label class="field-label">팀 A</label>
+            <select id="edit-team-a">
+              <option value="미정">미정</option>
+              <option value="신룡즈">신룡즈</option>
+              <option value="근결 야구단">근결 야구단</option>
+              <option value="송정중">송정중</option>
+              <option value="효양중">효양중</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="field-label">팀 A 점수 (선택)</label>
+            <input type="number" id="edit-score-a" min="0" max="99" placeholder="-" />
+          </div>
+          <div class="form-group">
+            <label class="field-label">팀 B</label>
+            <select id="edit-team-b">
+              <option value="미정">미정</option>
+              <option value="신룡즈">신룡즈</option>
+              <option value="근결 야구단">근결 야구단</option>
+              <option value="송정중">송정중</option>
+              <option value="효양중">효양중</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="field-label">팀 B 점수 (선택)</label>
+            <input type="number" id="edit-score-b" min="0" max="99" placeholder="-" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="field-label">승리 팀</label>
+          <select id="edit-winner">
+            <option value="미정">미정</option>
+            <option value="신룡즈">신룡즈</option>
+            <option value="근결 야구단">근결 야구단</option>
+            <option value="송정중">송정중</option>
+            <option value="효양중">효양중</option>
+          </select>
+        </div>
+        <div class="form-footer" style="margin-top: 14px;">
+          <button type="button" class="btn-outline" onclick="closeBracketModal()">닫기</button>
+          <button type="submit" id="bracket-save-btn" class="btn-primary">저장하기</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
   <script>
     // ========================================================
-    // 1. Supabase 연결 설정
+    // Supabase 연결 설정
     // ========================================================
     const SUPABASE_URL = "https://otmnnywksyhwhoowctgi.supabase.co";
     const SUPABASE_KEY = "sb_publishable_-4E-jhmZQ6g82u0orxgS1Q_ofCeskVJ";
-
-    // ========================================================
-    // 2. [승/무/패 점수 수정하는 곳]
-    // ========================================================
-    const teamsData = [
-      { name: "신룡즈",      logo: "sinryong.png",  win: 0, draw: 0, loss: 0 },
-      { name: "근결 야구단", logo: "geungyeol.png", win: 0, draw: 0, loss: 0 },
-      { name: "송정중",      logo: "songjeong.png", win: 0, draw: 0, loss: 0 },
-      { name: "효양중",      logo: "hyoyang.png",   win: 0, draw: 0, loss: 0 }
-    ];
-
     const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+
+    const TEAM_LOGOS = {
+      "신룡즈": "sinryong.png",
+      "근결 야구단": "geungyeol.png",
+      "송정중": "songjeong.png",
+      "효양중": "hyoyang.png"
+    };
+    const TEAM_NAMES = ["신룡즈", "근결 야구단", "송정중", "효양중"];
+
     let isAdmin = false;
     let memberMode = "login";
+    let standingsFilter = "전체";
+    let currentBracketSeason = "summer";
+    let cachedScores = [];
+    let cachedBrackets = [];
 
     function escapeHtml(str) {
       return String(str)
@@ -995,6 +1396,8 @@
       } else if (sizeType === "small") {
         box.className = "img-fallback circle small";
         box.innerText = "로고";
+      } else if (sizeType === "tiny") {
+        box.style.display = "none";
       } else {
         box.className = "img-fallback circle large";
         box.innerText = `파일 없음\n(${originalSrc})`;
@@ -1002,9 +1405,46 @@
       img.replaceWith(box);
     }
 
+    function renderTeamLogoImg(teamName, sizeType = "small") {
+      const logo = TEAM_LOGOS[teamName];
+      if (!logo) return "";
+      return `<img src="${logo}" alt="${escapeHtml(teamName)}" onerror="handleImgError(this, '${sizeType}')" />`;
+    }
+
+    function setStandingsFilter(filterName) {
+      standingsFilter = filterName;
+      document.querySelectorAll(".pill-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.filter === filterName);
+      });
+      renderStandings();
+    }
+
     function renderStandings() {
       const tbody = document.getElementById("standings-body");
-      const sorted = [...teamsData].sort((a, b) => {
+      const stats = {};
+      TEAM_NAMES.forEach(name => {
+        stats[name] = { name, logo: TEAM_LOGOS[name], win: 0, draw: 0, loss: 0 };
+      });
+
+      cachedScores.forEach(m => {
+        const isRegular = m.season === "썸머리그" || m.season === "윈터리그";
+        if (!isRegular) return;
+        if (standingsFilter !== "전체" && m.season !== standingsFilter) return;
+
+        if (!stats[m.home_team] || !stats[m.away_team]) return;
+        if (m.home_score > m.away_score) {
+          stats[m.home_team].win += 1;
+          stats[m.away_team].loss += 1;
+        } else if (m.home_score < m.away_score) {
+          stats[m.away_team].win += 1;
+          stats[m.home_team].loss += 1;
+        } else {
+          stats[m.home_team].draw += 1;
+          stats[m.away_team].draw += 1;
+        }
+      });
+
+      const sorted = Object.values(stats).sort((a, b) => {
         if (b.win !== a.win) return b.win - a.win;
         if (b.draw !== a.draw) return b.draw - a.draw;
         return a.loss - b.loss;
@@ -1039,10 +1479,229 @@
       document.getElementById(sectionId).classList.add("active");
       window.scrollTo({ top: 0, behavior: "smooth" });
 
+      if (sectionId === "standings") loadScores();
+      if (sectionId === "bracket") loadBrackets();
       if (sectionId === "news") loadNews();
       if (sectionId === "community") loadPosts();
     }
 
+    // ================= 스코어보드 기능 =================
+    async function loadScores() {
+      const listEl = document.getElementById("scores-list");
+      const { data, error } = await sb
+        .from("scores")
+        .select("id, season, match_date, home_team, away_team, home_score, away_score")
+        .order("match_date", { ascending: false })
+        .order("id", { ascending: false });
+
+      if (error) {
+        cachedScores = [];
+        renderStandings();
+        listEl.innerHTML = `<div class="empty-box">스코어보드 테이블이 아직 없거나 불러오지 못했습니다. (1단계 SQL을 실행해 주세요)</div>`;
+        return;
+      }
+
+      cachedScores = data || [];
+      renderStandings();
+
+      if (cachedScores.length === 0) {
+        listEl.innerHTML = `<div class="empty-box">등록된 경기 결과가 아직 없습니다.</div>`;
+        return;
+      }
+
+      listEl.innerHTML = cachedScores.map(m => {
+        const homeClass = m.home_score > m.away_score ? "score-win" : (m.home_score < m.away_score ? "score-lose" : "");
+        const awayClass = m.away_score > m.home_score ? "score-win" : (m.away_score < m.home_score ? "score-lose" : "");
+        return `
+          <article class="score-card">
+            <div class="score-meta">
+              <span class="season-tag">${escapeHtml(m.season)}</span>
+              <span class="feed-date">${escapeHtml(m.match_date)}</span>
+            </div>
+            <div class="score-matchup">
+              <div class="score-team">
+                ${renderTeamLogoImg(m.home_team, "tiny")}
+                <span class="score-team-name">${escapeHtml(m.home_team)}</span>
+              </div>
+              <div class="score-numbers">
+                <span class="${homeClass}">${m.home_score}</span>
+                <span style="color: #9ca3af; font-size: 1.1rem;">:</span>
+                <span class="${awayClass}">${m.away_score}</span>
+              </div>
+              <div class="score-team right">
+                <span class="score-team-name">${escapeHtml(m.away_team)}</span>
+                ${renderTeamLogoImg(m.away_team, "tiny")}
+              </div>
+            </div>
+            ${isAdmin ? `
+              <div class="feed-actions">
+                <button class="btn-danger" onclick="deleteScore(${m.id})">삭제</button>
+              </div>
+            ` : ""}
+          </article>
+        `;
+      }).join("");
+    }
+
+    async function submitScore(e) {
+      e.preventDefault();
+      if (!isAdmin) return;
+      hideAlert("score-alert");
+
+      const season = document.getElementById("score-season").value;
+      const match_date = document.getElementById("score-date").value;
+      const home_team = document.getElementById("score-home-team").value;
+      const away_team = document.getElementById("score-away-team").value;
+      const home_score = Number(document.getElementById("score-home-val").value);
+      const away_score = Number(document.getElementById("score-away-val").value);
+
+      if (home_team === away_team) {
+        showAlert("score-alert", "홈 팀과 원정 팀은 서로 다른 팀이어야 합니다.", "error");
+        return;
+      }
+
+      const btn = document.getElementById("score-submit-btn");
+      btn.disabled = true;
+      const { error } = await sb.from("scores").insert([{
+        season, match_date, home_team, away_team, home_score, away_score
+      }]);
+      btn.disabled = false;
+
+      if (error) {
+        showAlert("score-alert", error.message, "error");
+        return;
+      }
+
+      showAlert("score-alert", "경기 결과가 등록되었고 순위표에 반영되었습니다!", "success");
+      loadScores();
+    }
+
+    async function deleteScore(id) {
+      if (!isAdmin) return;
+      if (!confirm("이 경기 결과를 삭제할까요? (순위표에서도 빠집니다)")) return;
+      const { error } = await sb.from("scores").delete().eq("id", id);
+      if (error) {
+        alert("삭제 실패: " + error.message);
+        return;
+      }
+      loadScores();
+    }
+
+    // ================= 토너먼트 대진표 기능 =================
+    function switchBracketSeason(season) {
+      currentBracketSeason = season;
+      document.getElementById("bracket-tab-summer").classList.toggle("active", season === "summer");
+      document.getElementById("bracket-tab-winter").classList.toggle("active", season === "winter");
+      renderBrackets();
+    }
+
+    async function loadBrackets() {
+      const boardEl = document.getElementById("bracket-board");
+      const { data, error } = await sb
+        .from("brackets")
+        .select("*")
+        .order("sort_order", { ascending: true });
+
+      if (error) {
+        boardEl.innerHTML = `<div class="empty-box" style="grid-column: span 2;">대진표 테이블이 아직 없거나 불러오지 못했습니다. (1단계 SQL을 실행해 주세요)</div>`;
+        return;
+      }
+
+      cachedBrackets = data || [];
+      renderBrackets();
+    }
+
+    function renderBrackets() {
+      const boardEl = document.getElementById("bracket-board");
+      const items = cachedBrackets.filter(b => b.season === currentBracketSeason);
+
+      if (items.length === 0) {
+        boardEl.innerHTML = `<div class="empty-box" style="grid-column: span 2;">등록된 대진표 데이터가 없습니다.</div>`;
+        return;
+      }
+
+      boardEl.innerHTML = items.map(item => {
+        const isFinal = item.id.endsWith("_final");
+        const winA = item.winner !== "미정" && item.winner === item.team_a;
+        const winB = item.winner !== "미정" && item.winner === item.team_b;
+        const scoreA = item.score_a !== null && item.score_a !== undefined ? item.score_a : "-";
+        const scoreB = item.score_b !== null && item.score_b !== undefined ? item.score_b : "-";
+
+        return `
+          <div class="bracket-card ${isFinal ? "is-final" : ""}">
+            <div class="bracket-head">
+              <span class="bracket-round">${escapeHtml(item.round_label)}</span>
+              ${isAdmin ? `<button class="btn-outline" onclick="openBracketModal('${escapeHtml(item.id)}')">수정</button>` : ""}
+            </div>
+            <div class="bracket-row ${winA ? "winner-row" : ""}">
+              <div class="bracket-team">
+                ${renderTeamLogoImg(item.team_a, "tiny")}
+                <span>${escapeHtml(item.team_a)}</span>
+              </div>
+              <span class="bracket-score">${scoreA}</span>
+            </div>
+            <div class="bracket-row ${winB ? "winner-row" : ""}">
+              <div class="bracket-team">
+                ${renderTeamLogoImg(item.team_b, "tiny")}
+                <span>${escapeHtml(item.team_b)}</span>
+              </div>
+              <span class="bracket-score">${scoreB}</span>
+            </div>
+            ${item.winner !== "미정" ? `<div class="bracket-winner-bar">🏆 승리: ${escapeHtml(item.winner)}</div>` : ""}
+          </div>
+        `;
+      }).join("");
+    }
+
+    function openBracketModal(id) {
+      const item = cachedBrackets.find(b => b.id === id);
+      if (!item) return;
+      hideAlert("bracket-alert");
+      document.getElementById("bracket-modal-title").textContent = item.round_label;
+      document.getElementById("edit-bracket-id").value = item.id;
+      document.getElementById("edit-team-a").value = item.team_a;
+      document.getElementById("edit-team-b").value = item.team_b;
+      document.getElementById("edit-score-a").value = item.score_a ?? "";
+      document.getElementById("edit-score-b").value = item.score_b ?? "";
+      document.getElementById("edit-winner").value = item.winner;
+      document.getElementById("bracket-modal").classList.add("open");
+    }
+
+    function closeBracketModal() {
+      document.getElementById("bracket-modal").classList.remove("open");
+    }
+
+    async function saveBracketMatch(e) {
+      e.preventDefault();
+      if (!isAdmin) return;
+      hideAlert("bracket-alert");
+
+      const id = document.getElementById("edit-bracket-id").value;
+      const team_a = document.getElementById("edit-team-a").value;
+      const team_b = document.getElementById("edit-team-b").value;
+      const rawA = document.getElementById("edit-score-a").value;
+      const rawB = document.getElementById("edit-score-b").value;
+      const score_a = rawA === "" ? null : Number(rawA);
+      const score_b = rawB === "" ? null : Number(rawB);
+      const winner = document.getElementById("edit-winner").value;
+
+      const btn = document.getElementById("bracket-save-btn");
+      btn.disabled = true;
+      const { error } = await sb.from("brackets").update({
+        team_a, team_b, score_a, score_b, winner
+      }).eq("id", id);
+      btn.disabled = false;
+
+      if (error) {
+        showAlert("bracket-alert", error.message, "error");
+        return;
+      }
+
+      closeBracketModal();
+      loadBrackets();
+    }
+
+    // ================= 뉴스 / 커뮤니티 =================
     document.getElementById("news-content").addEventListener("input", (e) => {
       document.getElementById("news-char-count").textContent = `${e.target.value.length} / 2000자`;
     });
@@ -1203,7 +1862,7 @@
       loadPosts();
     }
 
-    // ================= 일반 회원 로그인 / 회원가입 모달 =================
+    // ================= 일반 회원 & 관리자 로그인 =================
     function openMemberModal(mode = "login") {
       hideAlert("member-alert");
       switchMemberMode(mode);
@@ -1260,11 +1919,9 @@
 
       await checkAuthStatus();
       closeMemberModal();
-      loadNews();
-      loadPosts();
+      refreshAllTabs();
     }
 
-    // ================= 관리자 전용 로그인 모달 =================
     function openAdminModal() {
       hideAlert("login-alert");
       document.getElementById("admin-modal").classList.add("open");
@@ -1300,18 +1957,22 @@
       }
 
       closeAdminModal();
-      loadNews();
-      loadPosts();
+      refreshAllTabs();
     }
 
     async function handleLogout() {
       await sb.auth.signOut();
       await checkAuthStatus();
+      refreshAllTabs();
+    }
+
+    function refreshAllTabs() {
+      loadScores();
+      loadBrackets();
       loadNews();
       loadPosts();
     }
 
-    // ================= 로그인 상태 & 권한 확인 =================
     async function checkAuthStatus() {
       const { data: { session } } = await sb.auth.getSession();
 
@@ -1324,10 +1985,11 @@
 
       const email = session?.user?.email ? escapeHtml(session.user.email) : "";
 
-      // 뉴스 작성 폼: 관리자만 보임
+      // 관리자 전용 폼 표시
       document.getElementById("news-form").style.display = isAdmin ? "block" : "none";
+      document.getElementById("score-form").style.display = isAdmin ? "block" : "none";
 
-      // 커뮤니티 글쓰기 폼: 로그인한 모든 사용자(일반 회원 + 관리자)에게 보임
+      // 커뮤니티 글쓰기: 로그인한 회원 모두 가능
       document.getElementById("post-login-gate").style.display = session ? "none" : "block";
       document.getElementById("post-form").style.display = session ? "block" : "none";
 
@@ -1355,8 +2017,13 @@
       }
     }
 
+    // 오늘 날짜 기본값 세팅 및 초기 로딩
+    document.getElementById("score-date").value = new Date().toISOString().split("T")[0];
     renderStandings();
-    checkAuthStatus();
+    checkAuthStatus().then(() => {
+      loadScores();
+      loadBrackets();
+    });
   </script>
 </body>
 </html>
