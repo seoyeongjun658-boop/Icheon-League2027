@@ -43,7 +43,7 @@
     }
 
     .nav-container {
-      max-width: 1080px;
+      max-width: 1120px;
       margin: 0 auto;
       padding: 12px 20px;
       display: flex;
@@ -85,9 +85,9 @@
       background-color: transparent;
       border: 1px solid transparent;
       color: var(--text-sub);
-      padding: 8px 13px;
+      padding: 8px 12px;
       border-radius: 999px;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 600;
       cursor: pointer;
       transition: background-color 0.15s ease, color 0.15s ease;
@@ -107,7 +107,7 @@
     /* 메인 콘텐츠 영역 */
     main {
       flex: 1;
-      max-width: 1080px;
+      max-width: 1120px;
       width: 100%;
       margin: 0 auto;
       padding: 34px 20px 64px;
@@ -200,17 +200,14 @@
       border-radius: 999px;
       font-size: 0.92rem;
       font-weight: 700;
-      transition: background-color 0.15s ease;
     }
 
-    .insta-btn:hover {
-      background-color: #374151;
-    }
+    .insta-btn:hover { background-color: #374151; }
 
     .quick-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
-      gap: 14px;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px;
       margin-top: 20px;
     }
 
@@ -218,7 +215,7 @@
       background-color: #ffffff;
       border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 22px 14px;
+      padding: 20px 14px;
       text-align: center;
       cursor: pointer;
       color: var(--text-main);
@@ -231,19 +228,19 @@
     }
 
     .quick-card .icon {
-      font-size: 1.8rem;
-      margin-bottom: 10px;
+      font-size: 1.7rem;
+      margin-bottom: 8px;
       display: block;
     }
 
     .quick-card h3 {
-      font-size: 1.02rem;
+      font-size: 1rem;
       font-weight: 700;
       margin-bottom: 4px;
     }
 
     .quick-card span {
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       color: var(--text-sub);
     }
 
@@ -276,13 +273,13 @@
       border: 1px solid var(--border);
       border-radius: 16px;
       overflow-x: auto;
-      margin-bottom: 36px;
+      margin-bottom: 34px;
     }
 
     table {
       width: 100%;
       border-collapse: collapse;
-      min-width: 420px;
+      min-width: 440px;
     }
 
     thead {
@@ -291,23 +288,23 @@
     }
 
     th {
-      padding: 15px 14px;
+      padding: 14px;
       font-size: 0.9rem;
       font-weight: 700;
       color: #374151;
       text-align: center;
     }
 
-    th.team-col, td.team-col { text-align: left; }
+    th.team-col, td.team-col, th.left-col, td.left-col { text-align: left; }
 
     tbody tr { border-bottom: 1px solid var(--border); }
     tbody tr:last-child { border-bottom: none; }
     tbody tr:hover { background-color: #f9fafb; }
 
     td {
-      padding: 16px 14px;
+      padding: 14px;
       text-align: center;
-      font-size: 1rem;
+      font-size: 0.96rem;
       font-weight: 600;
     }
 
@@ -342,10 +339,7 @@
       flex-shrink: 0;
     }
 
-    .team-cell span {
-      font-weight: 700;
-      font-size: 1rem;
-    }
+    .team-cell span { font-weight: 700; font-size: 1rem; }
 
     /* 스코어보드 카드 */
     .score-grid-form {
@@ -388,16 +382,8 @@
       gap: 14px;
     }
 
-    .score-team {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .score-team.right {
-      justify-content: flex-end;
-      text-align: right;
-    }
+    .score-team { display: flex; align-items: center; gap: 10px; }
+    .score-team.right { justify-content: flex-end; text-align: right; }
 
     .score-team img {
       width: 34px;
@@ -408,10 +394,7 @@
       flex-shrink: 0;
     }
 
-    .score-team-name {
-      font-weight: 700;
-      font-size: 0.98rem;
-    }
+    .score-team-name { font-weight: 700; font-size: 0.98rem; }
 
     .score-numbers {
       display: flex;
@@ -427,46 +410,7 @@
     .score-win { color: var(--accent); }
     .score-lose { color: var(--text-sub); }
 
-    /* 3. 참가 구단 (단색 배경) */
-    .teams-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 20px;
-    }
-
-    .team-card {
-      border-radius: 20px;
-      padding: 36px 24px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      min-height: 270px;
-      color: #ffffff;
-    }
-
-    .team-card img {
-      width: 145px;
-      height: 145px;
-      object-fit: cover;
-      border-radius: 50%;
-      margin-bottom: 18px;
-      border: 3px solid rgba(255, 255, 255, 0.4);
-    }
-
-    .team-card h3 {
-      font-size: 1.4rem;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-    }
-
-    .theme-sinryong  { background-color: #166534; }
-    .theme-geungyeol { background-color: #0f244d; }
-    .theme-songjeong { background-color: #15803d; }
-    .theme-hyoyang   { background-color: #0f766e; }
-
-    /* 4. 토너먼트 대진표 */
+    /* 3. 토너먼트 대진표 */
     .bracket-tabs {
       display: flex;
       gap: 8px;
@@ -555,12 +499,7 @@
       border: 1px solid var(--border);
     }
 
-    .bracket-score {
-      font-weight: 800;
-      font-size: 1rem;
-      min-width: 26px;
-      text-align: right;
-    }
+    .bracket-score { font-weight: 800; font-size: 1rem; min-width: 26px; text-align: right; }
 
     .bracket-winner-bar {
       margin-top: 8px;
@@ -569,28 +508,201 @@
       color: #15803d;
     }
 
-    /* 5. 리그 일정 */
-    .schedule-box {
-      background-color: #ffffff;
-      border: 1px dashed #cbd5e1;
+    /* 4. 참가 구단 (단색 배경 + 유니폼 정보) */
+    .teams-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .team-card {
       border-radius: 20px;
-      padding: 72px 24px;
+      padding: 36px 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      min-height: 280px;
+      color: #ffffff;
+    }
+
+    .team-card img {
+      width: 140px;
+      height: 140px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 16px;
+      border: 3px solid rgba(255, 255, 255, 0.4);
+    }
+
+    .team-card h3 {
+      font-size: 1.4rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .team-sub {
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.85);
+      margin-top: 4px;
+    }
+
+    .uniform-badge {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background-color: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .theme-sinryong  { background-color: #166534; }
+    .theme-geungyeol { background-color: #0f244d; }
+    .theme-songjeong { background-color: #15803d; }
+    .theme-hyoyang   { background-color: #0f766e; }
+
+    /* 5. 리그 일정 */
+    .stage-badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      background-color: var(--bg-sub);
+      color: #374151;
+    }
+
+    .stage-badge.final {
+      background-color: #eff6ff;
+      color: var(--accent);
+      border: 1px solid #bfdbfe;
+    }
+
+    .schedule-note {
+      background-color: #f9fafb;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 18px;
+      font-size: 0.9rem;
+      color: var(--text-sub);
       text-align: center;
     }
 
-    .schedule-status {
-      display: inline-block;
-      padding: 10px 28px;
-      border-radius: 999px;
-      background-color: #eff6ff;
-      border: 1px solid #bfdbfe;
-      color: var(--accent);
-      font-size: 1.35rem;
-      font-weight: 800;
-      letter-spacing: 0.04em;
+    /* 6. 공식 규정 & 시상 */
+    .rules-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-bottom: 36px;
     }
 
-    /* 6 & 7. 뉴스 / 커뮤니티 공통 */
+    .rule-card {
+      background-color: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+    }
+
+    .rule-card.full {
+      grid-column: span 2;
+    }
+
+    .rule-card h3 {
+      font-size: 1.08rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .rule-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .rule-list li {
+      font-size: 0.92rem;
+      line-height: 1.5;
+      color: #374151;
+      padding-left: 14px;
+      position: relative;
+    }
+
+    .rule-list li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: 800;
+    }
+
+    .awards-block {
+      margin-bottom: 32px;
+    }
+
+    .awards-block-title {
+      font-size: 1.18rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .awards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .award-card {
+      background-color: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .award-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .award-pos {
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--accent);
+    }
+
+    .award-winner {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .award-winner.pending {
+      color: #9ca3af;
+      font-weight: 700;
+    }
+
+    .award-meta {
+      font-size: 0.82rem;
+      color: var(--text-sub);
+    }
+
+    /* 7 & 8. 뉴스 / 커뮤니티 공통 */
     .board-form {
       background-color: #ffffff;
       border: 1px solid var(--border);
@@ -626,12 +738,7 @@
       border-bottom: 1px solid var(--border);
     }
 
-    .form-title {
-      font-size: 1.05rem;
-      font-weight: 700;
-      margin-bottom: 14px;
-    }
-
+    .form-title { font-size: 1.05rem; font-weight: 700; margin-bottom: 14px; }
     .form-group { margin-bottom: 12px; }
 
     label.field-label {
@@ -661,11 +768,7 @@
     }
 
     input:focus, select:focus, textarea:focus { border-color: var(--accent); }
-
-    textarea {
-      resize: vertical;
-      min-height: 90px;
-    }
+    textarea { resize: vertical; min-height: 90px; }
 
     .form-footer {
       display: flex;
@@ -676,10 +779,7 @@
       margin-top: 10px;
     }
 
-    .form-hint {
-      font-size: 0.82rem;
-      color: var(--text-sub);
-    }
+    .form-hint { font-size: 0.82rem; color: var(--text-sub); }
 
     .btn-primary {
       background-color: var(--accent);
@@ -730,25 +830,10 @@
       display: none;
     }
 
-    .alert.error {
-      display: block;
-      background-color: #fef2f2;
-      color: #b91c1c;
-      border: 1px solid #fecaca;
-    }
+    .alert.error { display: block; background-color: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; }
+    .alert.success { display: block; background-color: #f0fdf4; color: #15803d; border: 1px solid #bbf7d0; }
 
-    .alert.success {
-      display: block;
-      background-color: #f0fdf4;
-      color: #15803d;
-      border: 1px solid #bbf7d0;
-    }
-
-    .feed-list {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
+    .feed-list { display: flex; flex-direction: column; gap: 14px; }
 
     .feed-card {
       background-color: #ffffff;
@@ -843,10 +928,7 @@
       cursor: pointer;
     }
 
-    .modal-tab-btn.active {
-      background-color: #ffffff;
-      color: var(--text-main);
-    }
+    .modal-tab-btn.active { background-color: #ffffff; color: var(--text-main); }
 
     .role-badge {
       display: inline-block;
@@ -857,17 +939,8 @@
       margin-right: 6px;
     }
 
-    .role-admin {
-      background-color: #eff6ff;
-      color: var(--accent);
-      border: 1px solid #bfdbfe;
-    }
-
-    .role-member {
-      background-color: #f0fdf4;
-      color: #15803d;
-      border: 1px solid #bbf7d0;
-    }
+    .role-admin { background-color: #eff6ff; color: var(--accent); border: 1px solid #bfdbfe; }
+    .role-member { background-color: #f0fdf4; color: #15803d; border: 1px solid #bbf7d0; }
 
     footer {
       text-align: center;
@@ -879,7 +952,7 @@
     }
 
     .footer-inner {
-      max-width: 1080px;
+      max-width: 1120px;
       margin: 0 auto;
       display: flex;
       align-items: center;
@@ -888,21 +961,14 @@
       gap: 10px;
     }
 
-    .footer-btns {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
+    .footer-btns { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 
-    @media (max-width: 720px) {
+    @media (max-width: 760px) {
       .nav-container { flex-direction: column; align-items: stretch; }
       .brand { justify-content: center; }
       nav { justify-content: center; }
-      .teams-grid { grid-template-columns: 1fr; }
-      .bracket-board { grid-template-columns: 1fr; }
-      .bracket-card.is-final { grid-column: span 1; }
-      .score-grid-form { grid-template-columns: 1fr; }
+      .teams-grid, .rules-grid, .awards-grid, .bracket-board, .score-grid-form { grid-template-columns: 1fr; }
+      .rule-card.full, .bracket-card.is-final { grid-column: span 1; }
       .score-matchup { grid-template-columns: 1fr; text-align: center; justify-items: center; }
       .score-team.right { justify-content: center; }
       .hero h1 { font-size: 1.55rem; }
@@ -925,6 +991,7 @@
         <button class="nav-btn" data-target="bracket" onclick="showSection('bracket')">대진표</button>
         <button class="nav-btn" data-target="teams" onclick="showSection('teams')">참가 구단</button>
         <button class="nav-btn" data-target="schedule" onclick="showSection('schedule')">리그 일정</button>
+        <button class="nav-btn" data-target="rules" onclick="showSection('rules')">규정 · 시상</button>
         <button class="nav-btn" data-target="news" onclick="showSection('news')">뉴스</button>
         <button class="nav-btn" data-target="community" onclick="showSection('community')">커뮤니티</button>
       </nav>
@@ -937,7 +1004,7 @@
       <div class="hero">
         <img src="logo.png" alt="이천 리그 공식 로고" class="hero-logo" onerror="handleImgError(this, 'hero')" />
         <h1>ICHEON LEAGUE</h1>
-        <p class="hero-sub">이천 리그 공식 홈페이지</p>
+        <p class="hero-sub">2026 이천 리그 공식 홈페이지</p>
         <a href="https://www.instagram.com/2000.league/" target="_blank" rel="noopener noreferrer" class="insta-btn">
           📸 이천 리그 공식 인스타그램 (@2000.league)
         </a>
@@ -957,12 +1024,17 @@
         <div class="quick-card" onclick="showSection('teams')">
           <span class="icon">⚾</span>
           <h3>참가 구단</h3>
-          <span>리그 참가 4개 팀 보기</span>
+          <span>참가 4개 팀 &amp; 유니폼</span>
         </div>
         <div class="quick-card" onclick="showSection('schedule')">
           <span class="icon">📅</span>
           <h3>리그 일정</h3>
-          <span>경기 일정 확인하기</span>
+          <span>2026 썸머 확정 일정</span>
+        </div>
+        <div class="quick-card" onclick="showSection('rules')">
+          <span class="icon">📋</span>
+          <h3>규정 · 시상</h3>
+          <span>경기 규칙 &amp; 수상 현황</span>
         </div>
         <div class="quick-card" onclick="showSection('news')">
           <span class="icon">📰</span>
@@ -1006,7 +1078,6 @@
         </table>
       </div>
 
-      <!-- 스코어보드 -->
       <div class="section-header">
         <div>
           <h2>경기 스코어보드</h2>
@@ -1015,7 +1086,6 @@
         <button class="btn-outline" onclick="loadScores()">새로고침</button>
       </div>
 
-      <!-- 관리자만 보이는 스코어 추가 폼 -->
       <form id="score-form" class="board-form" style="display: none;" onsubmit="submitScore(event)">
         <div class="form-title">경기 결과 추가 (관리자 전용)</div>
         <div id="score-alert" class="alert"></div>
@@ -1071,7 +1141,7 @@
       </div>
     </section>
 
-    <!-- 3. 토너먼트 대진표 섹션 (썸머 / 윈터 분리) -->
+    <!-- 3. 토너먼트 대진표 섹션 -->
     <section id="bracket" class="section">
       <div class="section-header">
         <div>
@@ -1091,12 +1161,12 @@
       </div>
     </section>
 
-    <!-- 4. 참가 구단 섹션 -->
+    <!-- 4. 참가 구단 섹션 (유니폼 정보 반영) -->
     <section id="teams" class="section">
       <div class="section-header">
         <div>
           <h2>참가 구단</h2>
-          <p>이천 리그 소속 구단</p>
+          <p>2026 이천 리그 소속 4개 구단</p>
         </div>
       </div>
 
@@ -1104,11 +1174,15 @@
         <div class="team-card theme-sinryong">
           <img src="sinryong.png" alt="신룡즈 로고" onerror="handleImgError(this, 'large')" />
           <h3>신룡즈</h3>
+          <div class="team-sub">증포 &amp; 사동 연합</div>
+          <span class="uniform-badge">👕 유니폼: 연두색 조끼</span>
         </div>
 
         <div class="team-card theme-geungyeol">
           <img src="geungyeol.png" alt="근결 야구단 로고" onerror="handleImgError(this, 'large')" />
           <h3>근결 야구단</h3>
+          <div class="team-sub">이천중 근결 동아리</div>
+          <span class="uniform-badge">👕 유니폼: 학교 체육복 (남색)</span>
         </div>
 
         <div class="team-card theme-songjeong">
@@ -1119,24 +1193,206 @@
         <div class="team-card theme-hyoyang">
           <img src="hyoyang.png" alt="효양중 로고" onerror="handleImgError(this, 'large')" />
           <h3>효양중</h3>
+          <div class="team-sub">효양중 티볼부</div>
         </div>
       </div>
     </section>
 
-    <!-- 5. 리그 일정 섹션 -->
+    <!-- 5. 리그 일정 섹션 (2026 썸머리그 확정 일정) -->
     <section id="schedule" class="section">
       <div class="section-header">
         <div>
-          <h2>리그 일정</h2>
+          <h2>2026 썸머리그 확정 일정</h2>
+          <p>사전 스프링캠프부터 이천 시리즈 결승전까지 공식 일정</p>
         </div>
       </div>
 
-      <div class="schedule-box">
-        <div class="schedule-status">미확정</div>
+      <div class="table-wrap" style="margin-bottom: 16px;">
+        <table>
+          <thead>
+            <tr>
+              <th style="width: 150px;">단계</th>
+              <th class="left-col">매치업 / 내용</th>
+              <th style="width: 120px;">일자</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="stage-badge">사전 준비</span></td>
+              <td class="left-col">합동 스프링캠프 (효양 피처 부족 대책 결정)</td>
+              <td>1월 16일</td>
+            </tr>
+            <tr>
+              <td><span class="stage-badge">1라운드</span></td>
+              <td class="left-col">슈퍼리그 1차전 (송정 vs 신룡)</td>
+              <td>2월 20일</td>
+            </tr>
+            <tr>
+              <td><span class="stage-badge">1라운드</span></td>
+              <td class="left-col">메가리그 1차전 (이천 vs 효양)</td>
+              <td>2월 21일</td>
+            </tr>
+            <tr>
+              <td><span class="stage-badge">1라운드</span></td>
+              <td class="left-col">메가리그 2차전</td>
+              <td>2월 27일</td>
+            </tr>
+            <tr>
+              <td><span class="stage-badge">1라운드</span></td>
+              <td class="left-col">슈퍼리그 2차전</td>
+              <td>2월 28일</td>
+            </tr>
+            <tr>
+              <td><span class="stage-badge">2라운드</span></td>
+              <td class="left-col">패자부활전 1차전</td>
+              <td>3월 13일</td>
+            </tr>
+            <tr>
+              <td><span class="stage-badge">2라운드</span></td>
+              <td class="left-col">플레이오프 1차전</td>
+              <td>3월 14일</td>
+            </tr>
+            <tr>
+              <td><span class="stage-badge">2라운드</span></td>
+              <td class="left-col">패자부활전 2차전</td>
+              <td>3월 20일</td>
+            </tr>
+            <tr>
+              <td><span class="stage-badge">2라운드</span></td>
+              <td class="left-col">플레이오프 2차전</td>
+              <td>3월 21일</td>
+            </tr>
+            <tr>
+              <td><span class="stage-badge">2라운드</span></td>
+              <td class="left-col">패자부활전 3차전</td>
+              <td>3월 27일</td>
+            </tr>
+            <tr>
+              <td><span class="stage-badge">2라운드</span></td>
+              <td class="left-col">플레이오프 3차전</td>
+              <td>3월 28일</td>
+            </tr>
+            <tr>
+              <td><span class="stage-badge">3라운드</span></td>
+              <td class="left-col">와일드카드 1차전</td>
+              <td>4월 10일</td>
+            </tr>
+            <tr>
+              <td><span class="stage-badge">3라운드</span></td>
+              <td class="left-col">와일드카드 2차전</td>
+              <td>4월 17일</td>
+            </tr>
+            <tr>
+              <td><span class="stage-badge">3라운드</span></td>
+              <td class="left-col">와일드카드 3차전</td>
+              <td>4월 24일</td>
+            </tr>
+            <tr>
+              <td><span class="stage-badge final">결승전 (5전 3선승)</span></td>
+              <td class="left-col">이천 시리즈 1차전</td>
+              <td>5월 3일</td>
+            </tr>
+            <tr>
+              <td><span class="stage-badge final">결승전</span></td>
+              <td class="left-col">이천 시리즈 2차전</td>
+              <td>5월 9일</td>
+            </tr>
+            <tr>
+              <td><span class="stage-badge final">결승전</span></td>
+              <td class="left-col">이천 시리즈 3차전</td>
+              <td>5월 15일</td>
+            </tr>
+            <tr>
+              <td><span class="stage-badge final">결승전</span></td>
+              <td class="left-col">이천 시리즈 4차전</td>
+              <td>5월 22일</td>
+            </tr>
+            <tr>
+              <td><span class="stage-badge final">결승전</span></td>
+              <td class="left-col">이천 시리즈 5차전</td>
+              <td>5월 29일</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="schedule-note">
+        ❄️ 윈터리그 일정은 추후 확정 예정입니다.
       </div>
     </section>
 
-    <!-- 6. 뉴스 섹션 -->
+    <!-- 6. 공식 규정 & 시상 섹션 -->
+    <section id="rules" class="section">
+      <!-- 수상 현황 (관리자만 수정 가능) -->
+      <div class="section-header">
+        <div>
+          <h2>시상 수상 현황</h2>
+          <p>슈퍼 글러브 · 인피니티 어워드 · 리그 MVP 수상자 (관리자만 수정 가능)</p>
+        </div>
+        <button class="btn-outline" onclick="loadAwards()">새로고침</button>
+      </div>
+
+      <div id="awards-container">
+        <div class="empty-box" style="margin-bottom: 36px;">불러오는 중...</div>
+      </div>
+
+      <!-- 공식 경기 규정 -->
+      <div class="section-header">
+        <div>
+          <h2>이천 리그 공식 규정</h2>
+          <p>경기 규격, 진행 방식 및 시상 선정 기준</p>
+        </div>
+      </div>
+
+      <div class="rules-grid">
+        <div class="rule-card">
+          <h3>🏟 경기 규격 및 용품</h3>
+          <ul class="rule-list">
+            <li><strong>경기 장소:</strong> 복하천 야구장 (리틀 규격)</li>
+            <li><strong>마운드-홈플레이트 거리:</strong> 12m</li>
+            <li><strong>공인구:</strong> BMC 연식구</li>
+            <li><strong>배트 규정:</strong> 나무, 카본, 알루미늄 배트 모두 허용</li>
+          </ul>
+        </div>
+
+        <div class="rule-card">
+          <h3>⚾ 경기 진행 규정</h3>
+          <ul class="rule-list">
+            <li><strong>정규 이닝:</strong> 5이닝 (연장전 시 최대 2이닝 추가)</li>
+            <li><strong>선발 투수 승리 요건:</strong> 최소 3이닝 이상 투구</li>
+            <li><strong>강제 이닝 종료 (콜드 규정):</strong> 한 이닝에 볼넷 4개 허용 시 이닝 강제 종료 (다음 이닝 잔루 승계 없음)</li>
+            <li><strong>도루:</strong> 허용</li>
+          </ul>
+        </div>
+
+        <div class="rule-card">
+          <h3>⚖️ 리그 운영 규정</h3>
+          <ul class="rule-list">
+            <li><strong>심판 배정:</strong> 경기가 없는 나머지 2팀에서 각각 2~3명씩 심판 차출</li>
+            <li><strong>선수 트레이드:</strong> 팀 간 트레이드 허용 (팀당 최대 3회 제한)</li>
+          </ul>
+        </div>
+
+        <div class="rule-card">
+          <h3>🏆 시상 선정 기준</h3>
+          <ul class="rule-list">
+            <li><strong>슈퍼 글러브 (9명):</strong> 투수 1 · 포수 1 · 내야수 4 · 외야수 3 (야수 20타석 / 투수 20이닝, 기준 부문 Top 3 후보 등록 후 투표)</li>
+            <li><strong>인피니티 어워드 (4상):</strong> 타율상 · 출루상 · 홈런상 · 최동원상 (타자 20타석 / 투수 20이닝 이상)</li>
+            <li><strong>리그 MVP:</strong> 수상자 중 전체 투표 1등 선정 (동률 시 동점자 재투표)</li>
+          </ul>
+        </div>
+
+        <div class="rule-card full">
+          <h3>📌 슈퍼 글러브 후보 자격 상세 (규정 타석 20타석 / 규정 투구 20이닝)</h3>
+          <ul class="rule-list">
+            <li><strong>야수 부문 (3위 이내):</strong> ① 최다 안타, ② 최다 홈런, ③ 최다 사사구, ④ 최다 도루 중 최소 1개 이상 Top 3 진입</li>
+            <li><strong>투수 부문 (3위 이내):</strong> ① 최다 탈삼진, ② 최소 실점, ③ 최소 볼넷, ④ 최다 이닝 소화 중 최소 1개 이상 Top 3 진입</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. 뉴스 섹션 -->
     <section id="news" class="section">
       <div class="section-header">
         <div>
@@ -1166,7 +1422,7 @@
       </div>
     </section>
 
-    <!-- 7. 커뮤니티 섹션 -->
+    <!-- 8. 커뮤니티 섹션 -->
     <section id="community" class="section">
       <div class="section-header">
         <div>
@@ -1249,7 +1505,7 @@
   <div id="admin-modal" class="modal-backdrop" onclick="if(event.target === this) closeAdminModal()">
     <div class="modal">
       <h3>관리자 전용 로그인</h3>
-      <p>뉴스·스코어·대진표 관리 권한이 있는 관리자만 로그인할 수 있습니다.</p>
+      <p>뉴스·스코어·대진표·수상 현황 관리 권한이 있는 관리자만 로그인할 수 있습니다.</p>
       <div id="login-alert" class="alert"></div>
       <form onsubmit="handleAdminLogin(event)">
         <div class="form-group">
@@ -1322,6 +1578,40 @@
     </div>
   </div>
 
+  <!-- 수상 현황 수정 모달 (관리자 전용) -->
+  <div id="award-modal" class="modal-backdrop" onclick="if(event.target === this) closeAwardModal()">
+    <div class="modal">
+      <h3 id="award-modal-title">수상자 수정</h3>
+      <p>수상자 이름과 소속 팀을 입력하세요. (초기화하려면 '미확정' 입력)</p>
+      <div id="award-alert" class="alert"></div>
+      <form onsubmit="saveAward(event)">
+        <input type="hidden" id="edit-award-id" />
+        <div class="form-group">
+          <label class="field-label">수상자 이름</label>
+          <input type="text" id="edit-award-winner" maxlength="20" placeholder="예: 홍길동 (또는 미확정)" required />
+        </div>
+        <div class="form-group">
+          <label class="field-label">소속 구단</label>
+          <select id="edit-award-team">
+            <option value="미정">미정</option>
+            <option value="신룡즈">신룡즈</option>
+            <option value="근결 야구단">근결 야구단</option>
+            <option value="송정중">송정중</option>
+            <option value="효양중">효양중</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="field-label">기록 / 비고 (선택)</label>
+          <input type="text" id="edit-award-note" maxlength="40" placeholder="예: 타율 0.450 / 5홈런" />
+        </div>
+        <div class="form-footer" style="margin-top: 14px;">
+          <button type="button" class="btn-outline" onclick="closeAwardModal()">닫기</button>
+          <button type="submit" id="award-save-btn" class="btn-primary">저장하기</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
   <script>
     // ========================================================
     // Supabase 연결 설정
@@ -1344,6 +1634,7 @@
     let currentBracketSeason = "summer";
     let cachedScores = [];
     let cachedBrackets = [];
+    let cachedAwards = [];
 
     function escapeHtml(str) {
       return String(str)
@@ -1481,11 +1772,12 @@
 
       if (sectionId === "standings") loadScores();
       if (sectionId === "bracket") loadBrackets();
+      if (sectionId === "rules") loadAwards();
       if (sectionId === "news") loadNews();
       if (sectionId === "community") loadPosts();
     }
 
-    // ================= 스코어보드 기능 =================
+    // ================= 스코어보드 =================
     async function loadScores() {
       const listEl = document.getElementById("scores-list");
       const { data, error } = await sb
@@ -1497,7 +1789,7 @@
       if (error) {
         cachedScores = [];
         renderStandings();
-        listEl.innerHTML = `<div class="empty-box">스코어보드 테이블이 아직 없거나 불러오지 못했습니다. (1단계 SQL을 실행해 주세요)</div>`;
+        listEl.innerHTML = `<div class="empty-box">스코어보드를 불러오지 못했습니다.</div>`;
         return;
       }
 
@@ -1587,7 +1879,7 @@
       loadScores();
     }
 
-    // ================= 토너먼트 대진표 기능 =================
+    // ================= 토너먼트 대진표 =================
     function switchBracketSeason(season) {
       currentBracketSeason = season;
       document.getElementById("bracket-tab-summer").classList.toggle("active", season === "summer");
@@ -1603,7 +1895,7 @@
         .order("sort_order", { ascending: true });
 
       if (error) {
-        boardEl.innerHTML = `<div class="empty-box" style="grid-column: span 2;">대진표 테이블이 아직 없거나 불러오지 못했습니다. (1단계 SQL을 실행해 주세요)</div>`;
+        boardEl.innerHTML = `<div class="empty-box" style="grid-column: span 2;">대진표를 불러오지 못했습니다.</div>`;
         return;
       }
 
@@ -1699,6 +1991,103 @@
 
       closeBracketModal();
       loadBrackets();
+    }
+
+    // ================= 시상 수상 현황 =================
+    async function loadAwards() {
+      const container = document.getElementById("awards-container");
+      const { data, error } = await sb
+        .from("awards")
+        .select("*")
+        .order("sort_order", { ascending: true });
+
+      if (error) {
+        container.innerHTML = `<div class="empty-box" style="margin-bottom: 36px;">수상 현황 테이블이 아직 없습니다. (1단계 SQL을 실행해 주세요)</div>`;
+        return;
+      }
+
+      cachedAwards = data || [];
+      renderAwards();
+    }
+
+    function renderAwardGroup(title, items) {
+      return `
+        <div class="awards-block">
+          <div class="awards-block-title">${title}</div>
+          <div class="awards-grid">
+            ${items.map(a => {
+              const isPending = !a.winner_name || a.winner_name === "미확정";
+              const teamText = a.team_name && a.team_name !== "미정" ? escapeHtml(a.team_name) : "";
+              const noteText = a.note ? escapeHtml(a.note) : "";
+              const metaParts = [teamText, noteText].filter(Boolean).join(" · ");
+              return `
+                <div class="award-card">
+                  <div class="award-card-top">
+                    <span class="award-pos">${escapeHtml(a.award_name)}</span>
+                    ${isAdmin ? `<button class="btn-outline" onclick="openAwardModal('${escapeHtml(a.id)}')">수정</button>` : ""}
+                  </div>
+                  <div class="award-winner ${isPending ? "pending" : ""}">${escapeHtml(a.winner_name || "미확정")}</div>
+                  ${metaParts ? `<div class="award-meta">${metaParts}</div>` : ""}
+                </div>
+              `;
+            }).join("")}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderAwards() {
+      const container = document.getElementById("awards-container");
+      const sg = cachedAwards.filter(a => a.category === "super_glove");
+      const inf = cachedAwards.filter(a => a.category === "infinity");
+      const mvp = cachedAwards.filter(a => a.category === "mvp");
+
+      container.innerHTML =
+        renderAwardGroup("🏆 슈퍼 글러브 (9명)", sg) +
+        renderAwardGroup("🎖 인피니티 어워드 (4개 부문)", inf) +
+        renderAwardGroup("⭐ 리그 MVP", mvp);
+    }
+
+    function openAwardModal(id) {
+      const item = cachedAwards.find(a => a.id === id);
+      if (!item) return;
+      hideAlert("award-alert");
+      document.getElementById("award-modal-title").textContent = `${item.award_name} 수상자 수정`;
+      document.getElementById("edit-award-id").value = item.id;
+      document.getElementById("edit-award-winner").value = item.winner_name || "미확정";
+      document.getElementById("edit-award-team").value = item.team_name || "미정";
+      document.getElementById("edit-award-note").value = item.note || "";
+      document.getElementById("award-modal").classList.add("open");
+    }
+
+    function closeAwardModal() {
+      document.getElementById("award-modal").classList.remove("open");
+    }
+
+    async function saveAward(e) {
+      e.preventDefault();
+      if (!isAdmin) return;
+      hideAlert("award-alert");
+
+      const id = document.getElementById("edit-award-id").value;
+      const winner_name = document.getElementById("edit-award-winner").value.trim() || "미확정";
+      const team_name = document.getElementById("edit-award-team").value;
+      const note = document.getElementById("edit-award-note").value.trim();
+
+      const btn = document.getElementById("award-save-btn");
+      btn.disabled = true;
+      const { error } = await sb.from("awards").update({
+        winner_name, team_name, note
+      }).eq("id", id);
+      btn.disabled = false;
+
+      if (error) {
+        showAlert("award-alert", error.message, "error");
+        return;
+      }
+
+      closeAwardModal();
+      loadAwards();
     }
 
     // ================= 뉴스 / 커뮤니티 =================
@@ -1969,6 +2358,7 @@
     function refreshAllTabs() {
       loadScores();
       loadBrackets();
+      loadAwards();
       loadNews();
       loadPosts();
     }
@@ -1985,11 +2375,9 @@
 
       const email = session?.user?.email ? escapeHtml(session.user.email) : "";
 
-      // 관리자 전용 폼 표시
       document.getElementById("news-form").style.display = isAdmin ? "block" : "none";
       document.getElementById("score-form").style.display = isAdmin ? "block" : "none";
 
-      // 커뮤니티 글쓰기: 로그인한 회원 모두 가능
       document.getElementById("post-login-gate").style.display = session ? "none" : "block";
       document.getElementById("post-form").style.display = session ? "block" : "none";
 
@@ -2017,12 +2405,12 @@
       }
     }
 
-    // 오늘 날짜 기본값 세팅 및 초기 로딩
     document.getElementById("score-date").value = new Date().toISOString().split("T")[0];
     renderStandings();
     checkAuthStatus().then(() => {
       loadScores();
       loadBrackets();
+      loadAwards();
     });
   </script>
 </body>
